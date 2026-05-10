@@ -1,0 +1,60 @@
+keyword,source,demand_count,en_products_found,en_best_search_term,en_avg_review,cn_products_found,cn_best_search_term,cn_avg_review,overall_products,overall_avg_review,mismatch_score,gap_type
+skin1004,track1,271,0,,0.0,,,,0,0.0,271.0,zero_supply
+benzoyl_peroxide,track1,188,0,,0.0,0.0,,0.0,0,0.0,188.0,zero_supply
+hormonal_skin,track1,79,0,,0.0,0.0,,0.0,0,0.0,79.0,zero_supply
+tatcha,track1,33,0,,0.0,,,,0,0.0,33.0,zero_supply
+skincare for hormonal skin concerns,track2,89,1,hormone balancing,2.0,0.0,,0.0,1,2.0,22.25,trend_sales_mismatch
+scar,track1,771,11,scar,37.1,10.0,痘坑,10.1,11,37.1,2.0183,partial_gap
+blackhead removal products,track2,8,0,,0.0,3.0,黑頭導出,0.0,3,0.0,2.0,partial_gap
+hyperpigmentation,track1,482,6,hyperpigmentation,70.2,,,,6,70.2,1.1256,partial_gap
+dryness,track1,742,45,dryness,119.4,45.0,缺水,119.4,45,119.4,0.6158,covered
+centella,track1,971,95,centella,1356.3,99.0,雷公根,266.2,99,266.2,0.3633,covered
+retinol,track1,827,95,retinol,506.9,97.0,視黃醇,269.5,97,269.5,0.3056,covered
+zinc_oxide,track1,10,1,zinc oxide,46.0,1.0,氧化鋅,8.0,1,46.0,0.2083,partial_gap
+peptide,track1,284,96,peptide,595.8,99.0,胜肽,144.0,99,144.0,0.1957,covered
+hyaluronic_acid,track1,695,97,hyaluronic acid,747.2,100.0,玻尿酸,502.9,100,502.9,0.1379,covered
+aha,track1,535,92,aha,554.1,95.0,乳酸,507.4,95,507.4,0.1052,covered
+niacinamide,track1,432,92,niacinamide,1954.4,97.0,煙酰胺,455.9,97,455.9,0.0945,covered
+salicylic_acid,track1,376,79,salicylic acid,418.9,29.0,水楊酸,634.1,79,418.9,0.0895,covered
+collagen,track1,468,97,collagen,718.8,99.0,膠原蛋白,559.0,99,559.0,0.0836,covered
+vitamin_c,track1,413,93,vitamin c,897.0,98.0,維他命C,509.3,98,509.3,0.0809,covered
+ceramide,track1,274,95,ceramide,400.0,47.0,神經醯胺,30.1,95,400.0,0.0683,covered
+azelaic_acid,track1,215,83,azelaic acid,501.9,9.0,壬二酸,264.2,83,501.9,0.0427,covered
+eye cream for dark circles,track2,17,69,brightening eye,49.2,3.0,Eye Cream 黑眼圈,1797.3,69,49.2,0.0338,covered
+fragrance_free,track1,112,32,fragrance free,276.5,95.0,無香,377.2,95,377.2,0.0296,covered
+kojic_acid,track1,21,30,kojic acid,72.7,7.0,曲酸,135.4,30,72.7,0.0285,covered
+glycerin,track1,103,20,glycerin,47.0,31.0,甘油,471.5,31,471.5,0.0218,covered
+hada_labo,track1,79,1,hada labo,44.0,13.0,肌研,371.2,13,371.2,0.0212,covered
+laneige,track1,94,100,laneige,442.9,0.0,,0.0,100,442.9,0.0212,covered
+arbutin,track1,70,31,arbutin,339.9,10.0,熊果苷,174.1,31,339.9,0.0205,covered
+innisfree,track1,66,97,innisfree,329.4,,,,97,329.4,0.02,covered
+anua,track1,190,100,anua,982.9,,,,100,982.9,0.0193,covered
+intensive hydration products,track2,16,34,plumping hydrator,83.1,17.0,強效保濕,302.8,34,83.1,0.019,covered
+tranexamic_acid,track1,114,35,tranexamic acid,702.6,16.0,傳明酸,177.1,35,702.6,0.0162,covered
+clean_beauty,track1,114,99,clean beauty,839.4,98.0,純素,195.9,99,839.4,0.0136,covered
+non_comedogenic,track1,18,9,non comedogenic,150.9,9.0,不堵塞毛孔,150.9,9,150.9,0.0132,covered
+numbuzin,track1,69,100,numbuzin,560.7,,,,100,560.7,0.0123,covered
+tea_tree,track1,47,93,tea tree,421.7,93.0,茶樹,414.5,93,421.7,0.0111,covered
+squalane,track1,74,99,squalane,759.4,18.0,角鯊烷,147.4,99,759.4,0.0097,covered
+targeted acne treatment for specific face zones,track2,53,99,acne spot,572.1,1.0,Zones祛痘,0.0,99,572.1,0.0092,covered
+cosrx,track1,241,100,cosrx,2728.3,,,,100,2728.3,0.0088,covered
+effective firming serum,track2,8,95,firming serum,89.3,,,,95,89.3,0.0088,covered
+anti-aging serum,track2,8,95,firming serum,89.3,73.0,抗氧化,6.8,95,89.3,0.0088,covered
+oil-control sunscreen,track2,29,80,oil control,433.8,13.0,控油防晒,364.9,80,433.8,0.0067,covered
+cleanser for mixed skin,track2,6,11,oil balancing cleanser,142.0,0.0,,0.0,11,142.0,0.0042,covered
+oil-control products,track2,17,80,oil control,433.8,,,,80,433.8,0.0039,covered
+scar treatment products,track2,9,36,blemish treatment,299.3,4.0,痘印,5.8,36,299.3,0.003,covered
+gel consistency SPF,track2,3,32,gel sunscreen,112.0,10.0,Lightweight 防曬,30.8,32,112.0,0.0027,covered
+youthful skin products for teens,track2,3,39,collagen boost,120.1,22.0,抗老化,3.7,39,120.1,0.0025,covered
+skin brightening and evening out skin tone,track2,10,99,skin tone serum,480.0,90.0,美白,2434.2,99,480.0,0.0021,covered
+affordable brightening products,track2,4,99,brightening serum,409.9,0.0,,0.0,99,409.9,0.001,covered
+daily use toner pads,track2,3,100,toner pad,373.1,30.0,Daily 洁面,293.1,100,373.1,0.0008,covered
+pore minimizer products,track2,4,97,skin tightening,503.0,31.0,控毛孔,272.0,97,503.0,0.0008,covered
+anti-redness mask,track2,4,86,anti redness,361.0,100.0,舒膚 MASK,588.7,100,588.7,0.0007,covered
+azelaic acid products,track2,4,44,azelaic acid serum,552.3,9.0,壬二酸,264.2,44,552.3,0.0007,covered
+retinoid products,track2,7,99,acne treatment,1046.8,43.0,維A酸,132.7,99,1046.8,0.0007,covered
+Korean Vitamin C serum alternative,track2,3,100,vitamin c serum,538.2,0.0,,0.0,100,538.2,0.0006,covered
+k-beauty treatments masks,track2,3,94,mask pack,466.9,29.0,韓式護膚 Masks,194.4,94,466.9,0.0006,covered
+effective exfoliation products,track2,4,30,glycolic acid,129.0,99.0,去角質,946.4,99,946.4,0.0004,covered
+cream absorption issues,track2,4,12,absorbable cream,10.7,100.0,保濕霜,2301.1,100,2301.1,0.0002,covered
+facial products for hydration,track2,4,95,hydration serum,1055.8,100.0,保濕 Facial,2580.7,100,2580.7,0.0002,covered

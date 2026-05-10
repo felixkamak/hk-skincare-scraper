@@ -1,0 +1,60 @@
+﻿keyword,source,demand_count,en_products_found,en_best_search_term,en_avg_review,cn_products_found,cn_best_search_term,cn_avg_review,overall_products,overall_avg_review,mismatch_score,gap_type
+centella,track1,971,0,,0.0,0.0,,0.0,0,0.0,971.0,zero_supply
+retinol,track1,827,0,,0.0,0.0,,0.0,0,0.0,827.0,zero_supply
+scar,track1,771,0,,0.0,0.0,,0.0,0,0.0,771.0,zero_supply
+dryness,track1,742,0,,0.0,0.0,,0.0,0,0.0,742.0,zero_supply
+hyaluronic_acid,track1,695,0,,0.0,0.0,,0.0,0,0.0,695.0,zero_supply
+aha,track1,535,0,,0.0,0.0,,0.0,0,0.0,535.0,zero_supply
+hyperpigmentation,track1,482,0,,0.0,,,,0,0.0,482.0,zero_supply
+collagen,track1,468,0,,0.0,0.0,,0.0,0,0.0,468.0,zero_supply
+niacinamide,track1,432,0,,0.0,0.0,,0.0,0,0.0,432.0,zero_supply
+vitamin_c,track1,413,0,,0.0,0.0,,0.0,0,0.0,413.0,zero_supply
+salicylic_acid,track1,376,0,,0.0,0.0,,0.0,0,0.0,376.0,zero_supply
+peptide,track1,284,0,,0.0,0.0,,0.0,0,0.0,284.0,zero_supply
+ceramide,track1,274,0,,0.0,0.0,,0.0,0,0.0,274.0,zero_supply
+skin1004,track1,271,0,,0.0,,,,0,0.0,271.0,zero_supply
+cosrx,track1,241,0,,0.0,,,,0,0.0,241.0,zero_supply
+azelaic_acid,track1,215,0,,0.0,0.0,,0.0,0,0.0,215.0,zero_supply
+anua,track1,190,0,,0.0,,,,0,0.0,190.0,zero_supply
+benzoyl_peroxide,track1,188,0,,0.0,0.0,,0.0,0,0.0,188.0,zero_supply
+clean_beauty,track1,114,0,,0.0,0.0,,0.0,0,0.0,114.0,zero_supply
+tranexamic_acid,track1,114,0,,0.0,0.0,,0.0,0,0.0,114.0,zero_supply
+fragrance_free,track1,112,0,,0.0,0.0,,0.0,0,0.0,112.0,zero_supply
+glycerin,track1,103,0,,0.0,0.0,,0.0,0,0.0,103.0,zero_supply
+laneige,track1,94,0,,0.0,0.0,,0.0,0,0.0,94.0,zero_supply
+skincare for hormonal skin concerns,track2,89,0,,0.0,0.0,,0.0,0,0.0,89.0,zero_supply
+hormonal_skin,track1,79,0,,0.0,0.0,,0.0,0,0.0,79.0,zero_supply
+hada_labo,track1,79,0,,0.0,0.0,,0.0,0,0.0,79.0,zero_supply
+squalane,track1,74,0,,0.0,0.0,,0.0,0,0.0,74.0,zero_supply
+arbutin,track1,70,0,,0.0,0.0,,0.0,0,0.0,70.0,zero_supply
+numbuzin,track1,69,0,,0.0,,,,0,0.0,69.0,zero_supply
+innisfree,track1,66,0,,0.0,,,,0,0.0,66.0,zero_supply
+targeted acne treatment for specific face zones,track2,53,0,,0.0,0.0,,0.0,0,0.0,53.0,zero_supply
+tea_tree,track1,47,0,,0.0,0.0,,0.0,0,0.0,47.0,zero_supply
+tatcha,track1,33,0,,0.0,,,,0,0.0,33.0,zero_supply
+oil-control sunscreen,track2,29,0,,0.0,0.0,,0.0,0,0.0,29.0,zero_supply
+kojic_acid,track1,21,0,,0.0,0.0,,0.0,0,0.0,21.0,zero_supply
+non_comedogenic,track1,18,0,,0.0,0.0,,0.0,0,0.0,18.0,zero_supply
+eye cream for dark circles,track2,17,0,,0.0,0.0,,0.0,0,0.0,17.0,zero_supply
+oil-control products,track2,17,0,,0.0,,,,0,0.0,17.0,zero_supply
+intensive hydration products,track2,16,0,,0.0,0.0,,0.0,0,0.0,16.0,zero_supply
+zinc_oxide,track1,10,0,,0.0,0.0,,0.0,0,0.0,10.0,zero_supply
+skin brightening and evening out skin tone,track2,10,0,,0.0,0.0,,0.0,0,0.0,10.0,zero_supply
+scar treatment products,track2,9,0,,0.0,0.0,,0.0,0,0.0,9.0,zero_supply
+anti-aging serum,track2,8,0,,0.0,0.0,,0.0,0,0.0,8.0,zero_supply
+effective firming serum,track2,8,0,,0.0,,,,0,0.0,8.0,zero_supply
+blackhead removal products,track2,8,0,,0.0,0.0,,0.0,0,0.0,8.0,zero_supply
+retinoid products,track2,7,0,,0.0,0.0,,0.0,0,0.0,7.0,zero_supply
+cleanser for mixed skin,track2,6,0,,0.0,0.0,,0.0,0,0.0,6.0,zero_supply
+affordable brightening products,track2,4,0,,0.0,0.0,,0.0,0,0.0,4.0,zero_supply
+anti-redness mask,track2,4,0,,0.0,0.0,,0.0,0,0.0,4.0,zero_supply
+azelaic acid products,track2,4,0,,0.0,0.0,,0.0,0,0.0,4.0,zero_supply
+cream absorption issues,track2,4,0,,0.0,0.0,,0.0,0,0.0,4.0,zero_supply
+effective exfoliation products,track2,4,0,,0.0,0.0,,0.0,0,0.0,4.0,zero_supply
+facial products for hydration,track2,4,0,,0.0,0.0,,0.0,0,0.0,4.0,zero_supply
+pore minimizer products,track2,4,0,,0.0,0.0,,0.0,0,0.0,4.0,zero_supply
+Korean Vitamin C serum alternative,track2,3,0,,0.0,0.0,,0.0,0,0.0,3.0,zero_supply
+daily use toner pads,track2,3,0,,0.0,0.0,,0.0,0,0.0,3.0,zero_supply
+gel consistency SPF,track2,3,0,,0.0,0.0,,0.0,0,0.0,3.0,zero_supply
+k-beauty treatments masks,track2,3,0,,0.0,0.0,,0.0,0,0.0,3.0,zero_supply
+youthful skin products for teens,track2,3,0,,0.0,0.0,,0.0,0,0.0,3.0,zero_supply

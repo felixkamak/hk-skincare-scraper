@@ -1,0 +1,443 @@
+﻿need,category,frequency,confidence,sample_quote,sources,languages
+targeted acne treatment for specific face zones,product_type,12,high,oily and acne prone skin products a to z,"instagram, lihkg, reddit, youtube","en, zh"
+skincare for hormonal skin concerns,concern,9,high,I got a ton of hormonal acne when I was pregnant,"babykingdom, instagram, lihkg, reddit, youtube","en, zh"
+body moisturizer,product_type,8,low,夏天到啦 成日玩戶外活動的我 一定要有 ✨BRIGHT WHITE✨美白補充營養品先可以玩得放心 唔怕變黑,"instagram, lihkg, reddit, youtube","en, zh"
+oil-control products,product_type,6,high,waking up to the greasiest face ever,"lihkg, reddit, youtube","en, zh"
+targeted treatment for specific face zones,product_type,4,high,"large, painful cyst on my chin and around my hairline","babykingdom, lihkg, reddit","en, zh"
+intensive hydration products,product_type,4,high,皮膚乾到一晚搽幾次精華都唔夠...,"babykingdom, lihkg",zh
+skincare for sensitive skin,concern,4,high,只敢揀啲成份簡單、又幫到手舒緩同補水嘅救急產品,"babykingdom, instagram, youtube","en, zh"
+eye cream for dark circles,product_type,3,high,去唔到黑眼圈,"babykingdom, youtube",zh
+hydrating products for dry skin,product_type,3,high,如果要說保濕補水，應該從玻尿酸開始,"babykingdom, instagram, reddit","en, zh"
+targeted treatment for under-eye skin texture,product_type,3,high,跪求去黑眼圈眼霜,"lihkg, reddit","en, zh"
+anti-aging skincare,product_type,3,high,冇，retinol 要慢慢由低濃度試起,babykingdom,zh
+blackhead removal products,product_type,3,high,眉心有堆黑頭,"babykingdom, lihkg",zh
+lightweight moisturizer,product_type,3,high,"Has anyone tried these? I'm most curious about how they compare in **texture, weight, and finish**.","instagram, lihkg, reddit","en, zh"
+oil-control sunscreen,product_type,3,high,"搽完防曬,去到食晏係office都出哂油","babykingdom, lihkg",zh
+pregnancy-safe skincare,product_type,3,high,Kak aman untuk bumil?,"babykingdom, instagram",zh
+effective firming serum,product_type,2,high,好似真係冇用過邊支firming serum係堅work,babykingdom,zh
+laser treatment for pigmentation,concern,2,high,激光去斑,babykingdom,zh
+affordable acne treatment,product_type,2,high,I have a bit of acne that I've tried to get rid of for years,reddit,en
+basic skincare routine,product_type,2,high,正常做最簡單既保濕（茶cream）同防曬就夠下次覆診再問醫生,lihkg,zh
+anti-aging serum,product_type,2,high,Anti aging,"reddit, youtube",en
+lightweight moisturizer for oily skin,product_type,2,high,I have semi oily skin even in winter and cannot stand the feeling of something sitting on my face or something greasy on my face,"lihkg, reddit","en, zh"
+moisturizing primer,product_type,2,high,可以分享下大家覺得最保濕既妝前乳嗎???,babykingdom,zh
+oil-free moisturizer,formulation,2,high,如果想買新的乳霜/乳液？應該用有油定無油,"lihkg, reddit","en, zh"
+retinoid products,product_type,2,high,A酸先至會有效,lihkg,zh
+scar treatment products,product_type,2,high,"Will it fade over time, and is there anything else I can do to improve it","lihkg, reddit","en, zh"
+skin brightening and evening out skin tone,concern,2,high,均勻膚色，去斑，嫩膚做d咩有效,"babykingdom, reddit","en, zh"
+skincare for hyperpigmentation,concern,2,high,手腳近期都出左好多斑,babykingdom,zh
+skincare products for hyperpigmentation,product_type,2,high,請問有去斑介紹嗎？,babykingdom,zh
+targeted acne treatment,product_type,2,high,Madagascar Centella Pro-Bio Essence Toner - Pretty good toner. Hydrating and helped to calm my skin down when it was breaking out.,reddit,en
+youthful skin products for teens,product_type,2,medium,Is that product ok for a 13 year old to use,"instagram, youtube","en, zh"
+acne scar treatment products,product_type,2,high,請問買邊隻牌子？去暗瘡印,babykingdom,zh
+acne treatment products,product_type,2,high,用埋azeclear acid 20% 都去極都去唔到清完又係第2個位再生,"lihkg, youtube","en, zh"
+thicker night cream,product_type,1,high,looking for a thicker night cream,reddit,en
+tinted sunscreen,product_type,1,high,有色防曬推介，平時可以均勻吓膚色？,babykingdom,zh
+tolerant SPF options,concern,1,high,"But no matter the brand, by the end of the day I always get redness",reddit,en
+top-rated product review,product_type,1,medium,Which Yes style top-ranking product is truly worth the buy?,youtube,en
+acne-friendly sunscreen,product_type,1,high,it cause me acne,youtube,en
+acne-prone skincare,product_type,1,high,"for acne-prone, sensitive, mostly combination",reddit,en
+acne-specific toners,product_type,1,high,"toners for oily, acne prone skin",youtube,en
+adolescent skincare products,product_type,1,high,do u have any tips on Korean skincare for 11-14 year olds,youtube,en
+advanced DNA-RNA technology,ingredient,1,high,hydrolized DNA-RNA Complex,instagram,zh
+affordable C+A regimen,product_type,1,high,未來美嘅早C晚A組合效果如何,lihkg,zh
+affordable anti-aging products,product_type,1,high,有邊個牌子又唔係話太貴，但係又幾好推介下,babykingdom,zh
+affordable brightening products,product_type,1,high,價錢都好貴！ 唔知work唔work,babykingdom,zh
+affordable brightening serums,product_type,1,high,佢話可以淡斑，但我無買 唔知得唔得 $9x/支,babykingdom,zh
+affordable eczema-friendly shampoo,product_type,1,high,Does anyone have any sensitive skin / eczema-friendly shampoo recs,reddit,en
+affordable eye care products,product_type,1,high,I’m running out of my toner and eye creams soon,reddit,en
+affordable eye cream options,product_type,1,high,求眼霜牌子推介,babykingdom,zh
+affordable firming serum,product_type,1,high,firming serum 係堅work…不用太貴,babykingdom,zh
+affordable high-quality serums,product_type,1,low,They raised the price on the Mary & may peptide serum,youtube,en
+affordable hyaluronic acid serum,product_type,1,high,"Babor 枝透明質酸安瓶 7x2ml精華,好用但好貴",babykingdom,zh
+affordable laser treatment,product_type,1,medium,用pico 機幾次已經好靚,babykingdom,zh
+affordable non-drying spf primer,product_type,1,high,searching all that time for something that didn't dry me out or give me acne,reddit,en
+affordable skincare for dry skin,product_type,1,high,please recommend some products,reddit,en
+affordable skincare options,product_type,1,medium,@maddienisa  kindly guide girls who can't afford such expensive Skin care routine.,instagram,en
+affordable whitening products,product_type,1,high,點解仲要去屈臣氏買 咚打手feel,babykingdom,zh
+affordable whitening supplements,product_type,1,high,見到有隻白蕃茄素嘅美白丸，想試，但好貴,babykingdom,zh
+age-specific skincare routines,product_type,1,high,curated based on your age group,instagram,en
+alcohol-free hydrating mask,product_type,1,high,試吓用d無酒精成份嘅mask,babykingdom,zh
+all-in-one herbal beauty care,product_type,1,high,Planet Ayurveda Gleaming Skin Hair Nail Formula,youtube,en
+allergy-friendly products,product_type,1,high,轉季完全冇事,babykingdom,zh
+alternative Olay sunscreen,product_type,1,high,有人推介simliar產品？prefer有少少白色,babykingdom,zh
+alternative acne treatment,product_type,1,high,Google 同YouTube 睇下 soolantra 舒利達睇下幫唔幫到你,lihkg,zh
+alternative dark spot cleanser,product_type,1,high,Panoxyl隻暗瘡洗面iHerb 冇得買,lihkg,zh
+alternative to azelaic acid,ingredient,1,low,maybe retinol would be better,reddit,en
+alternative to cerave moisturizer,product_type,1,high,寧願用cetaphil 105蚊個隻搽多少少好過感覺防曬真係對美白最重要,lihkg,zh
+alternative to toner,product_type,1,low,肌底液可以replace toner嗎,babykingdom,zh
+alternative treatments for skin irritation,product_type,1,high,睇醫生開類固醇嚴重就睇醫生開類固醇,lihkg,zh
+anti-aging facial treatment,product_type,1,high,"邊間 佢地冇高能量的機咩? 講明想收緊去紋, 仲叫人去清潔....",babykingdom,zh
+anti-aging moisturizer,product_type,1,high,my skin has been looking tired and dry,reddit,en
+anti-aging night serum,product_type,1,high,advanced night repair VS double serum,babykingdom,zh
+anti-aging products for mature skin,product_type,1,high,各位50歲的JW點護膚,babykingdom,zh
+anti-aging products with allantoin,ingredient,1,high,eucerin中文官網唔準，佢呢個表係對應同系列啫喱,instagram,zh
+anti-aging skincare products,product_type,1,high,求抗皺護膚品/療程推薦,babykingdom,zh
+anti-aging skincare routine,product_type,1,high,下顎線越來越模糊🥹眼尾、法令紋又開始現形,instagram,zh
+anti-oil body wash,product_type,1,high,背隻好多暗瘡可以用咩沖涼,lihkg,zh
+anti-redness mask,concern,1,high,解決因缺水造成敏感及粒粒問題,instagram,zh
+at-home full-body hair removal,product_type,1,high,想脱全身萬幾蚊出去脱,lihkg,zh
+azelaic acid products,ingredient,1,high,有冇人知香港邊到買到finacea azelaic acid 15%,lihkg,zh
+barrier repair serum for melanin rich skin,product_type,1,high,What’s a good barrier repair serum for melanin rich skin,reddit,en
+beef tallow balm,product_type,1,high,try Luminence's beef tallow balm,youtube,en
+blackhead removal services,product_type,1,high,真係去做下針清仲快！,babykingdom,zh
+blackhead removal without enlarged pores,concern,1,high,點解有洗臉護膚都咁多黑頭,babykingdom,zh
+blush for textured skin,product_type,1,high,shimmery/pearly blushes often enhance the appearance of skin texture,instagram,en
+body lotion for back acne and hyperpigmentation,product_type,1,high,之前有一段時間大腿有很多紅色的點點,instagram,zh
+brightening masks,product_type,1,high,有冇淡斑面膜介紹,babykingdom,zh
+calcium factor serum,product_type,1,high,有冇人用過鈣因子嗰隻精華,babykingdom,zh
+centella asiatica products,ingredient,1,high,Centella asiatica is such a powerhouse ingredient,instagram,en
+cetearyl alcohol tolerance tips,formulation,1,high,Please share any “illegal” tips for building tolerance to cetearyl alcohol,reddit,en
+cleanser for mixed skin,product_type,1,high,suitable for sensitive dehydrated oily skin,youtube,en
+cleanser in moisturizer format,formulation,1,high,They should make the cleanser package into a moisturizer,youtube,en
+cleanser or makeup remover for dry skin,product_type,1,high,有冇落妝油或者洗面奶？,lihkg,zh
+cleanser that eliminates need for second step,product_type,1,high,"When a cleanser does it all like that, it really makes you rethink the need for a second step",instagram,zh
+cleanser with multiple functions,product_type,1,high,"CeraVe SA Smoothing Cleanser, 可唔可以做埋卸粧…",instagram,zh
+cleansing oil for acne,formulation,1,high,This cleansing oil gave me acne,youtube,en
+clinical grade skincare devices,product_type,1,high,家用美容神器,instagram,zh
+combination moisturizer,product_type,1,medium,Hey I want to ask something. Recently i was thinking to purchase laneige skin cream toner+moisture. So after using this we don't need moisture or should I use one?,instagram,zh
+combination products,formulation,1,high,medicube 既ZERO安瓶可唔可以配合一齊用,lihkg,zh
+combination skin products,product_type,1,high,Simple not good for combination skin,youtube,en
+combination treatment for oily skin,product_type,1,high,想問之後我keep住淨係用支精華得唔得,lihkg,zh
+comfortable sunscreens for combination skin,product_type,1,high,what are some alternatives? I have combination skin and like it when I don’t feel something sitting on my skin,reddit,en
+compact facial essence,product_type,1,high,想轉呢隻試下，想問你係咪早晚搽？,babykingdom,zh
+concern for T-zone oil control,concern,1,high,以上全部都係講T字位,lihkg,zh
+consistent formulations across regions,product_type,1,high,do any other product or categories have differences,reddit,en
+consistent ingredient listing,ingredient,1,high,Has anyone tried the new reformulation? Their star ingredient 77% rice water just swapped out for plain water feels like a slap in the face.,reddit,en
+consistent product formulation,formulation,1,high,The B5 is my holy grail,reddit,en
+consistent retinol product,product_type,1,medium,a醇我啱啱試緊枝日本牌子 tunemakers,babykingdom,zh
+cost-effective skincare alternatives,product_type,1,high,any cost-effective alternatives,reddit,en
+cream absorption issues,concern,1,medium,It stays like as a layer underneath the moisturizer I tried searching in google but no luck,reddit,en
+customizable skincare routine,product_type,1,high,沒有100% fit ... 自己微調,babykingdom,zh
+customized skincare,product_type,1,high,係咪點都唔會搵到岩用既護膚品,babykingdom,zh
+cystic acne treatment,concern,1,high,For us with cystic acne… keep exfoliating lol,youtube,en
+daily cleansers for CTM routine,product_type,1,high,actually I am bit confused about cleansers which we can use in our daily CTM routine,instagram,en
+daily cream with SPF for non-makeup users,product_type,1,high,"帶粉紅色嘅day cream/ 底霜, 連spf",babykingdom,zh
+daily use toner pads,product_type,1,high,棉片可以每天濕敷嗎,instagram,zh
+daily wear powder with cleansing properties,product_type,1,high,可用洗面乳清潔的粉餅,babykingdom,zh
+dark spot correcting cream,product_type,1,high,I want the dark spot correcting cream,instagram,en
+dark spot/brightening serum,product_type,1,high,What’s the best dark spots/brightening serum,instagram,en
+day cream for concealing,product_type,1,high,AM個到淨係Eucerin Concealing Day Cream夠唔夠？,lihkg,zh
+deeply moisturizing products,product_type,1,high,I want some recommendations for deeply moisturizing products,reddit,en
+difficulty accessing products,product_type,1,high,香港仲難買過aestura,lihkg,zh
+disappointing K-beauty products,product_type,1,low,幫大家慳錢慳時間,youtube,en
+discounted YesStyle products,product_type,1,high,OMG I SEE THE VIVEEENE WESTWOOD BOX,reddit,en
+drugstore anti-aging products,product_type,1,medium,Trying to keep my routine as minimal as possible,reddit,en
+easier to use hair growth serum packaging,formulation,1,high,淨係覺得支精華好難開,babykingdom,zh
+eczema relief moisturizer,product_type,1,high,"combination of eczema flare-ups, dry patches everywhere",reddit,en
+eczema-specific products,product_type,1,high,I have eczema and dry skin,reddit,en
+effective VC serum,product_type,1,medium,有無邊隻VC 精華係唔笠？,lihkg,zh
+effective cellulite treatment products,product_type,1,high,用幾貴產品都搞唔掂個橙皮紋,instagram,zh
+effective comedone treatment mask,product_type,1,high,not effective enough for comedones,reddit,en
+effective dark spot treatment,concern,1,high,做咩去暗瘡印最有效,babykingdom,zh
+effective exfoliation products,product_type,1,high,你有冇定期去角質？,lihkg,zh
+effective firming serums,product_type,1,high,firming serum係堅work,babykingdom,zh
+effective tanning solutions,product_type,1,high,Need your help to get rid of this years of tanning,reddit,en
+effective whitening masks,product_type,1,high,零售店果d可能搽幾星期都無用,babykingdom,zh
+emergency skin relief,product_type,1,high,用完stridex水楊酸棉片之後皮膚過敏,lihkg,zh
+even application of mineral sunscreen,formulation,1,high,Does anybody have any other tips,reddit,en
+even skin tone for body and face,concern,1,high,i want to even out my skin tone,reddit,en
+even skin tone products,product_type,1,high,"Any product advice to help me out here. Biggest problem areas are my forehead, cheeks, and upper lip.",reddit,en
+exfoliating products,product_type,1,high,I use these exfoliating pads and micellar water,reddit,en
+exfoliating toner,product_type,1,high,Exfoliating Toner - if anyone has any recs for a Japanese/Korean exfoliating toner,reddit,en
+exosome technology skincare products,ingredient,1,high,成日聽人講Exosome外泌體技術,instagram,zh
+eye care products,product_type,1,high,有冇eye serum and cream 推介？,babykingdom,zh
+eye cream for dark circles and puffiness,product_type,1,high,請問你黑眼圈及眼袋犀利嗎？,babykingdom,zh
+eye cream for dry skin,product_type,1,high,偏乾性敏感皮膚，日日用，易被吸受。再搽ｃｒｅａｍ 訓,babykingdom,zh
+eye cream for fine lines,product_type,1,high,Any tips for dealing with this?,reddit,en
+eye-safe sunscreen,product_type,1,high,防曬令我眼部敏感,babykingdom,zh
+facial devices for double chin,product_type,1,high,改善輪廓及雙下巴,instagram,zh
+facial for hydration and brightening,product_type,1,high,想做d保濕美白facial,babykingdom,zh
+facial injectables and treatments,product_type,1,high,有冇邊間美容院係正牌醫生,lihkg,zh
+facial moisturizing and whitening,product_type,1,high,想做d保濕美白facial,babykingdom,zh
+facial products for hydration,product_type,1,high,有冇保濕facial推介？,babykingdom,zh
+facial treatment for wrinkles,product_type,1,high,"間美容院,我老到出晒法令紋",babykingdom,zh
+facial treatments for skin tightening,product_type,1,high,做唔到我想做的高能量的faical去收緊面部,babykingdom,zh
+fast-acting acne treatment,product_type,1,high,每日只需1分鐘🟢21日告別暗瘡肌👋🏻,instagram,zh
+firming serum with visible results,product_type,1,high,買既serum都唔係cheap嘢，但唔知...,babykingdom,zh
+firming serums,product_type,1,high,跪求去黑眼圈眼霜,babykingdom,zh
+formulation for better absorption,formulation,1,high,面膜偏厚，成日移位，又唔係話好吸收,lihkg,zh
+formulation for sensitive skin,formulation,1,high,唔笠！好補水！我前一日甩皮 搿完第二日冇事,instagram,zh
+formulation: less moisturizing options,formulation,1,high,有時嫌佢太潤，心郁郁想試呢隻,babykingdom,zh
+fragrance-free moisturizer,product_type,1,high,Stronger fragrance than the Liposome products. I do wish they would reduce the fragrance on this product.,reddit,en
+fragrance-free skincare options,product_type,1,high,I have a bad allergy to scents. The bubble skincare cream gave me a rash recently,instagram,zh
+fragrance-free vegan/cruelty-free products,product_type,1,high,what are your favorite fragrance-free products that are also vegan/cruelty-free,reddit,en
+full-body whitening treatment,product_type,1,high,全身美白既treatment,babykingdom,zh
+fun textures for consistency,formulation,1,high,bubble toners / bubble masks (feels like something is “happening”),reddit,en
+gel consistency SPF,formulation,1,high,interested in this one of the gel consistency,reddit,en
+gel mask availability,product_type,1,high,冇乜印象我記得一開頭係粉紅色paper mask同埋gel mask,lihkg,zh
+gel moisturizer in tube,formulation,1,high,"I am looking for that light, gel like consistency",reddit,en
+gender-neutral skincare,product_type,1,high,Halto Major®️ 的無性別護膚品牌,instagram,zh
+gentle A-aldehyde products,ingredient,1,high,A 醛效果一樣咁勁，但刺激感仲低啲,instagram,zh
+gentle acne treatment,product_type,1,high,用得呢啲護膚品黎我都準備生下轉M瘡,lihkg,zh
+gentle anti-acne products,product_type,1,high,N記銀罐cream覺得太刺激，啲皮膚繃緊得好厲害,lihkg,zh
+gentle brightening product,product_type,1,high,所以我都不敢試美白嘢，但我膚色深又想亮白Ｄ,babykingdom,zh
+gentle exfoliation products,product_type,1,high,溫和酸類配方，輕鬆煥新肌膚,instagram,zh
+gentle facial cleansing products,product_type,1,high,皮膚敏感，啲皮膚感覺好薄,babykingdom,zh
+gentle men's skincare service,product_type,1,high,男士係灣仔/銅鑼灣去邊間美容院較好,instagram,zh
+gentle physical exfoliant for dry skin,product_type,1,high,I want to maybe add a physical exfoliant,reddit,en
+gentle skincare options,product_type,1,high,印象中個味唔算好勁我淨係夜晚用,lihkg,zh
+glow primer,product_type,1,high,TIRTIR’s new Reflect Glow Prep Primer 💫,instagram,en
+glutathione products,ingredient,1,high,Hi I’m finding Gluta 😘,instagram,zh
+glutathione supplements,ingredient,1,high,睇番iherb記錄，2015年我已經食過,babykingdom,zh
+hair care products for dry climate,product_type,1,high,I live in an extremely dry climate,reddit,en
+hair darkening serum,product_type,1,high,50惠黑髪精華有冇效？,babykingdom,zh
+high SPF water-resistant sunscreen,product_type,1,high,搵一些防曬高的，A字頭個隻行山可以,babykingdom,zh
+high-energy pre and post aesthetic care products,product_type,1,medium,高能量醫美前後超正保濕修復產品有冇好用介紹？,babykingdom,zh
+home skincare devices,product_type,1,high,🌸 CurrentBody 射頻美容儀 🌸,instagram,zh
+hydrating and smoothing products,product_type,1,high,Where do I need to buy that product I think it can help to my skin getting smooth.,youtube,en
+hydrating b5 serum,product_type,1,high,"想要平平地$300樓下, 錢留黎做機用",lihkg,zh
+hydrating blurring moisturizer and sunscreen,product_type,1,high,I am in search of a blurring and hydrating moisturizer,reddit,en
+hydrating but not oily cream,formulation,1,high,cream身都係好軟但推開就偏油得嚟冇水份,lihkg,zh
+hydrating cleanser,product_type,1,high,最好避免起泡洗臉奶,lihkg,zh
+hydrating facial essence,product_type,1,high,肌研保濕精華好唔好,babykingdom,zh
+hydrating gel,product_type,1,high,有無日本買到既保濕gel 推介,lihkg,zh
+hydrating mask,product_type,1,high,月見透潤修護面膜,instagram,zh
+hydrating oil-control moisturizer,product_type,1,high,紫色油得嚟少焗仲要好似冇水份咁,lihkg,zh
+hydrating products for oily skin,product_type,1,high,想唔想做好補濕,lihkg,zh
+hydrating serum and night cream,product_type,1,high,serum之前用double serum有油會生瘡,lihkg,zh
+hydrating serums,product_type,1,high,本身有冇用邊隻保濕精華,lihkg,zh
+hygienic product formulation,formulation,1,high,the fact they were talking abt hygiene at the starting with the cleansing balm but then proceed to show a clay mask stick that should be applied directly on our face,youtube,en
+indigo overnight repair cream,product_type,1,high,Tatcha以前有個indigo cream敏感嗰時用幾好但停產咗,lihkg,zh
+ingredient for anti-aging,ingredient,1,high,抗老成份好清楚。期待你咁多分享,babykingdom,zh
+ingredient for oil control and inflammation,ingredient,1,medium,用後不再有黑頭暗粒‼️,instagram,zh
+ingredient guide,product_type,1,high,can you please tell me what ingredients that you will try and avoid,reddit,en
+ingredient: adapalene derivative,ingredient,1,high,見呢排有牌子出adapinoid product話係adapalene嘅衍生物,lihkg,zh
+ingredient: tea tree oil,ingredient,1,high,But tea tree oil it’s sooooo good for your skin,youtube,en
+innisfree cherry blossom products,product_type,1,high,where’d you buy the innisfree cherry blossom stuff i can never find it,youtube,en
+instructions for product use,formulation,1,high,可否講一次如果用水份面膜前敷這個 cream 的用法？,instagram,zh
+intensive moisturizers for dry skin,product_type,1,high,What are your absolute juiciest most lipid heavy barrier repairing moisturizers,reddit,en
+jojoba and castor oil product recommendations,product_type,1,high,has anyone purchased jojoba and/or castor oil,reddit,en
+k-beauty treatments masks,product_type,1,high,Also looking for good K-beauty masks or treatments!,reddit,en
+korean skincare products,product_type,1,high,what are these products?,youtube,en
+lacto calamine products,product_type,1,high,Try Lacto Calamine I'm telling you it's the besttt!!!!,youtube,en
+large capacity essences,product_type,1,high,"It depends on the product, but for me I consider over 150ml to be large",reddit,en
+large capacity moisturizers,product_type,1,high,睇住天氣好乾燥,babykingdom,zh
+larger packaging options,product_type,1,high,如果有大罐d就好啦,lihkg,zh
+less occlusive moisturizer,formulation,1,high,aestura真係超多人推但太occlusive,lihkg,zh
+lifting serum,product_type,1,high,用過邊隻lifting serum 最掂？,babykingdom,zh
+lighter textured snail products,formulation,1,high,怕會唔會好笠？我自己麻麻地痴笠笠嘅質感,babykingdom,zh
+lightweight concealer alternatives,product_type,1,high,I have been frustrated for so long with my concealers,reddit,en
+lightweight foundation,product_type,1,high,la mer 粉底液好用 cle de peau 搙出來好厚,babykingdom,zh
+lightweight hand cream,product_type,1,high,I feel like I need to let it sit on my skin to absorb but then I can’t get any work done,reddit,en
+lightweight high sealing product,product_type,1,medium,急救局部用高封閉性產品,lihkg,zh
+100% vegan products,product_type,1,high,成份係100%全素,instagram,zh
+AHA/BHA night products,product_type,1,medium,夜晚用夜晚用a酸,lihkg,zh
+lightweight moisturizing cream,formulation,1,high,用過water cream膚感好好,lihkg,zh
+lightweight mousse sunscreen,formulation,1,high,輕盈 mousse 配方嘅防曬,instagram,zh
+lightweight physical sunscreen,formulation,1,high,邊隻物理防曬最清爽,babykingdom,zh
+lightweight sunscreen,product_type,1,high,貼面沒有浮粉之餘,instagram,zh
+lip moisturizing balm,product_type,1,high,innisfree discontinued my HG product,reddit,en
+lip treatment that doesn't stick,formulation,1,high,takes forever to get it off in the morning,reddit,en
+location of skincare stores,product_type,1,high,唔知係咪唔開得名，可唔可以講下係D2 one 定係 D2 two個邊？,lihkg,zh
+long-lasting hydrating cream,product_type,1,high,But the moisture never lasts through to my next routine!!,reddit,en
+long-lasting hydration products,product_type,1,high,睇到話打一次可以last 到9個月,babykingdom,zh
+long-lasting makeup products,product_type,1,high,畫完四五個鐘之後咁啱check先發現融到變熊貓眼,youtube,zh
+long-lasting natural deodorant,product_type,1,high,natural deodorants tend to be aluminum-free,reddit,en
+long-lasting oil control products,product_type,1,high,lunch time forehead is oily and shiny,lihkg,zh
+long-term spot reduction products,product_type,1,medium,頭2個月(2~3日@次)，斑淡了後，我依家一周用一次,babykingdom,zh
+long-term use of acne treatment,product_type,1,high,轉用differin0.1試試先,lihkg,zh
+low maintenance skincare routine,product_type,1,high,冬天會懶得自己護膚,babykingdom,zh
+low-dose retinoid products,product_type,1,high,皮膚醫生問有冇興趣試低mg a酸,lihkg,zh
+luxury eye creams,product_type,1,high,想試下dior眼霜,lihkg,zh
+mask type options,product_type,1,high,係咪粉紅色包裝個款paper mask？,lihkg,zh
+medical skincare consultation,concern,1,low,你宜家用緊嘅產品係咪真係啱用？,lihkg,zh
+men's skincare for oil control,product_type,1,high,以前我塊臉都多油到on9 個人認為洗得太多臉反而有反效果,lihkg,zh
+men's skincare for oily skin,product_type,1,high,男士護膚控油分享,lihkg,zh
+men's skincare oil control products,product_type,1,medium,男士護膚控油分享,lihkg,zh
+micellar water recommendations,product_type,1,high,favorite micellar water?,instagram,en
+micro-needle sheet mask,product_type,1,high,屈臣氏買幾塊微針面膜,babykingdom,zh
+microneedle patches for acne,product_type,1,high,what about the MICRONEEDLE/MICRODART types,reddit,en
+milky essence dupes,product_type,1,high,trying to find a good dupe for it but every,reddit,en
+minimal ingredients face wash,formulation,1,high,i love the super minimal basic ingredients,reddit,en
+minimalist skincare products,product_type,1,high,Good skin doesn’t have to be complicated,instagram,en
+moisture spray for sensitive skin,product_type,1,high,Try the curel deep moisture spray as a toner,youtube,en
+moisturizers from Taiwanese brands,product_type,1,medium,除左Dr. Wu 有冇邊隻保濕好用,babykingdom,zh
+moisturizing and whitening facial treatments,product_type,1,high,想做d保濕美白facial,babykingdom,zh
+moisturizing essence,product_type,1,high,本身用sk2算唔算保濕精華,lihkg,zh
+moisturizing face cream,product_type,1,high,用啲面霜肌研／Estée Lauder，最近都好似唔夠保濕,lihkg,zh
+CO2 laser treatment for acne scars,product_type,1,medium,有無JM試做 Co2 laser,babykingdom,zh
+more affordable mask options,product_type,1,medium,買二送一，抵好多,babykingdom,zh
+morning cleansing alternatives,product_type,1,high,Is this a viable thing to do?,reddit,en
+multi-purpose serum,product_type,1,high,Ive used it for all over my face as a serum step,youtube,en
+nanotechnology skincare,product_type,1,high,採用比毛孔細既『奈米級 PDRN』技術,instagram,zh
+niacinamide and tranexamic acid serum combination,formulation,1,high,洗唔洗加niacinamide serum同tranexamic acid,lihkg,zh
+niacinamide-free sunscreen,product_type,1,high,i’m on the hunt for a good daily sunscreen that does NOT contain niacinamide,reddit,en
+nighttime routine,product_type,1,high,need the nighttime routine asap,instagram,en
+non-comedogenic cleansing oil,formulation,1,high,Unfortunately this cleansing oil broke me out,youtube,en
+non-drying milk sunscreen,product_type,1,high,Are milk sunscreens usually drying?,reddit,en
+non-greasy mineral sunscreen,product_type,1,high,But they're SO greasy and unpleasant,reddit,en
+non-greasy sunscreen,product_type,1,high,可護膚唔笠的防曬， 我5/6年前已經用緊50度,babykingdom,zh
+non-irritating moisturizer for oily skin,product_type,1,high,It's a very short sting but it lightly burns and as far as I know. That ain't good lol.,reddit,en
+non-irritating toner,product_type,1,medium,神仙水要睇你皮膚，有d 人出粒粒用都冇事,lihkg,zh
+non-oil cleanser for sunscreen,product_type,1,high,"What are your holy grail recommendations in this category, something that can be removed WITHOUT using an oil-based cleanser",reddit,en
+odorless cotton pads,product_type,1,high,Does anybody know if the smell indicates I have bought from a bad batch,reddit,en
+oil cleanser,product_type,1,high,I would like to try an oil cleanser along with an everyday cleanser,reddit,en
+oil control lotion,product_type,1,high,想減減油光同去瘡印,lihkg,zh
+oil control products,product_type,1,high,搽完到中午個額頭反哂光,lihkg,zh
+oil-based serum alternatives,product_type,1,medium,有冇jm鐘意用油類精華,babykingdom,zh
+oil-control face wash,product_type,1,high,請問有冇經驗jm推介一下 多謝大家,babykingdom,zh
+FDA certified products,product_type,1,medium,currentbody 折咗都要38xx...,babykingdom,zh
+oil-control skincare products,product_type,1,high,單靠護膚品完全唔搽化妝品，T區油光點都會出現,lihkg,zh
+Korean Vitamin C serum alternative,product_type,1,high,I’m wondering if there is a Korean or Asian beauty equivalent out there,reddit,en
+oil-control sunscreen for oily skin,product_type,1,high,Jane Iredale SPF 30 PA+++,lihkg,zh
+oil-free makeup products,product_type,1,medium,請問貼面程度係咪可以唔上碎粉定粧？,babykingdom,zh
+LED mask availability,product_type,1,high,又想買led mask,babykingdom,zh
+oil-free moisturizing sunscreen,product_type,1,high,防曬粉類防曬好難知道要用幾多,babykingdom,zh
+oil-free moisturizing sunscreen options,product_type,1,medium,請問Summer Friday的防曬是只能從蝦皮代購嗎,instagram,zh
+oily skin routine,product_type,1,high,Do oily skin plzzzzzz 😢😢😢😢😢,youtube,en
+online dermatology services,product_type,1,high,香港後兩者都好難外國起碼有線上處方服務,lihkg,zh
+oral acne treatment,product_type,1,medium,口服A酸,lihkg,zh
+organic floral water,product_type,1,high,100%有機的摩洛哥手工蒸餾橙花純露,instagram,zh
+pigmentation treatment,concern,1,high,岩岩用積分換左淡斑精華 唔知work唔work呢,babykingdom,zh
+pore minimizer products,product_type,1,high,I want to start implementing something that helps clear and minimize my pores,reddit,en
+pore-minimizing products,product_type,1,high,Im looking for OTC products that may help even and hydrate skin while shrinking pores,reddit,en
+post-acne skincare products,product_type,1,high,all my products have always been geared towards helping scabs,reddit,en
+post-laser skincare products,product_type,1,high,可以睇下邊款嗎？我都打緊激光去斑，可以同時擦,babykingdom,zh
+post-medical skincare,product_type,1,high,高能量醫美前後超正保濕修復產品有冇好用介紹,babykingdom,zh
+post-procedure skincare,product_type,1,high,高能量醫美前後超正保濕修復產品有冇好用介紹,babykingdom,zh
+post-treatment skincare,product_type,1,high,做完水光針之後用咩skincare好？,babykingdom,zh
+powder sunscreen for men,product_type,1,high,CANMAKE Silky Loose Moist Powder（含滑石粉）,lihkg,zh
+powder with SPF,product_type,1,high,補妝用有防曬既粉餅,babykingdom,zh
+prebiotics moisturizer dupe,product_type,1,high,Has anyone who knows and loves the Sephora Prebiotics Moisturizer found a dupe,reddit,en
+LED mask with more light settings,product_type,1,high,燈較少,babykingdom,zh
+prescription skincare for persistent issues,product_type,1,high,我有睇醫生啊 開左2支處方藥,lihkg,zh
+prescription skincare products,product_type,1,high,佢有冇開外用Clindamycin比你有嘅話唔好揼用嚟看門口,lihkg,zh
+product for open pores,concern,1,high,Ky ise open pores thik ho sakty hy kya,youtube,en
+product for sensitive skin,concern,1,high,塊面已經會鞋，紅腫,lihkg,zh
+product recommendations,product_type,1,high,Name bata do products ka 😢😢😢,youtube,en
+product with allantoin,ingredient,1,high,呢隻aging care紫色有allantoin都好好,lihkg,zh
+product_type for acne treatment,product_type,1,high,Maybe you shoud use roakkutan( izona) medicine. It s helpful for me,youtube,en
+product_type for basic skincare,product_type,1,high,im using these but the only thing happening is me breaking out,reddit,en
+product_type for dry skin hydration,product_type,1,high,乾性肌膚真係好難搞，搽埋護膚油都唔掂,babykingdom,zh
+product_type: hair growth treatment,product_type,1,high,"ive tried so many products, is boufff really okay?",instagram,zh
+product_type: online purchase options,product_type,1,high,屈記萬記都有但係香港行貨價可能去amazon/其他外國網望下？,lihkg,zh
+product_type: personalized skincare routine,product_type,1,high,Can you help me fix it?,youtube,en
+product_type: sunscreen recommendations,product_type,1,high,nov spf32防曬成分好唔好,lihkg,zh
+products for blackhead prevention,concern,1,high,成份唔伏 但用得多會反彈我試過一個禮拜用三次生得多咗黑頭,lihkg,zh
+products for combination skin,product_type,1,high,I have combination +sensitivity skin so what should I select,youtube,en
+products for forehead texture,product_type,1,high,What can I do to improve the texture of my forehead,reddit,en
+products for hyperpigmentation,product_type,1,high,Please share. Which is best to for hyperpigmentation and hydration?,instagram,zh
+products for persistent redness,concern,1,high,I have had this redness for a long time,reddit,en
+products for pore cleansing,product_type,1,high,同大家分享Skintific嘅泥膜棒🩷💚,instagram,zh
+products for sensitive skin,product_type,1,high,I have pretty sensitive skin,reddit,en
+products for uneven skin texture,concern,1,high,What would be some skincare recommendations for a person with pores + uneven texture,reddit,en
+products targeting blackheads,concern,1,medium,點解有洗臉護膚都咁多黑頭,babykingdom,zh
+products with both BB cream and sunscreen,product_type,1,high,防曬功能係咪我隻好少少吖,babykingdom,zh
+professional acne treatment,product_type,1,high,真係逐粒逐粒掹出嚟😍,instagram,zh
+proper toner application,formulation,1,high,Not in a mean way but normally you should not put toner pads on your face and then use another toner,youtube,en
+pump bottle for toner,formulation,1,high,Naturie came out with a botton pump attachment,reddit,en
+pure oil or oil-based serum,formulation,1,high,你想要純油定油類精華都可以,babykingdom,zh
+quality skincare products for beauty devices,product_type,1,low,美容儀不錯，護膚品質地就麻麻,youtube,zh
+quick-absorbing moisturizer,product_type,1,high,上臉啫喱質地超快吸收,instagram,zh
+rare beauty hope product,product_type,1,high,有冇rare beauty hope? 😢,youtube,en
+region-specific skincare formulations,formulation,1,high,香港同日本版有分別之前去日本太乾,lihkg,zh
+replacement for discontinued product,product_type,1,high,Can someone help me to find a dupe?,reddit,en
+restored product effectiveness,product_type,1,high,而家冇以前既效果,babykingdom,zh
+LED mask with multiple light colors,formulation,1,high,燈多少都影響到效果， 得51粒,babykingdom,zh
+retinol alternatives for mature skin,product_type,1,medium,早C晚A推介 or 好用精華都得,lihkg,zh
+retinol nose care,product_type,1,high,森田A醇鼻翼 鼻頭會唔會浮啲粉刺/黑頭,lihkg,zh
+retinol products for sensitive skin,product_type,1,medium,怕太刺激,lihkg,zh
+rosacea treatment products,product_type,1,high,I have rosacea on my cheeks which often is pustular,reddit,en
+rosacea-specific sun protection,product_type,1,high,敏感肌玫瑰痤瘡防曬,babykingdom,zh
+rose otto serum,product_type,1,high,Try the rose otto facial serum,youtube,en
+routine for cleaner skin after shaving,product_type,1,medium,If there's any routine or ideas as to what I could do to get cleaner skin overall that would be super helpful!,reddit,en
+routine for sun damage,concern,1,high,I’ve always know that my skin is sun damaged,reddit,en
+routine for thin skin,product_type,1,high,"I have very thin skin, that my veins are very visible",reddit,en
+safe ingredients for acne,ingredient,1,high,Is it safe for acne prone skin?,reddit,en
+safe laser treatment for scar-prone skin,concern,1,high,想去斑，但唔知激光去斑定皮秒去斑好？...,babykingdom,zh
+safe skincare during pregnancy,product_type,1,high,喺懷孕中可以安全使用,lihkg,zh
+LED mask with specific light settings,product_type,1,medium,Ulike led mask，272燈,babykingdom,zh
+scented day and night creams,product_type,1,high,想試下個香味OK嗎?當day cream定night cream,lihkg,zh
+sensitive eye treatment,product_type,1,high,diffin gel塊面太紅太敏感,lihkg,zh
+sensitive oily skin products,product_type,1,high,no product actually suits my skin even if I try new products,youtube,en
+sensitive skin dark circle cream,product_type,1,high,I have sensitive skin and haven't found the one for me yet,youtube,en
+sensitive skin relief,concern,1,high,敏感肌的我一用物理或化學刺激的保養品就會容易泛紅,instagram,zh
+sensitive skin routine,product_type,1,high,my makeup has never stayed on right,reddit,en
+serum with specific ingredients,product_type,1,high,會唔會試下rice power 11+kose serum shield,lihkg,zh
+setting spray for foundation longevity,product_type,1,high,Should I use a setting spray like always,reddit,en
+sheet mask as first step,routine_order,1,high,sheet mask has to be first one,youtube,en
+silicone-free SPF,product_type,1,high,"an AB SPF with no fragrance or sunscreen smell, that's also silicone free",reddit,en
+single-use toner pads,formulation,1,medium,Why do you need two toner pads? Shouldn’t we just use one for the whole face?,youtube,en
+skin barrier and humectant products,product_type,1,high,I feel that didn’t gain popularity for a few years,reddit,en
+skin barrier repair products,product_type,1,high,took around a month break to give my skin time to breathe,reddit,en
+Moroccan ingredient products,ingredient,1,high,natural Moroccan ingredients,instagram,zh
+skin brightening products,product_type,1,high,Add this Skin brightening duo,instagram,en
+skin brightening treatment,product_type,1,high,求去斑皮膚科醫生介紹,babykingdom,zh
+skin texture improvement products,concern,1,high,長期用毛孔細緻咗好多,instagram,zh
+skincare allergy support group,product_type,1,high,Did you try a new product and you're not sure why it's breaking you out?,reddit,en
+skincare and haircare products,product_type,1,high,Dr. Jenny’s top YesStyle picks,youtube,en
+skincare for bumpy skin,product_type,1,high,bumpy skin alternative?,instagram,zh
+skincare for digestive health acne,concern,1,high,"Stopped drinking alcohol, red wine included because there are ppl who think red wine is a better alternative",reddit,en
+skincare for high tolerance skin,concern,1,medium,有機會用A醇耐咗肌膚細嫩咗耐受唔到,lihkg,zh
+skincare for home facial devices,product_type,1,high,配合家用美容機做臉,babykingdom,zh
+NMN and exosome skincare products,ingredient,1,high,La Suisse NMN多重外泌體控油修復亮白精華水,youtube,en
+targeted hydration for tight skin,concern,1,high,my forehead is always tight feeling,reddit,en
+skincare for hyperpigmentation and age spots,concern,1,high,膚色不均、雀斑真係好困擾,instagram,zh
+skincare for laser treatment,product_type,1,high,Pico laser 后可以使用吗,babykingdom,zh
+skincare for mature Asian skin,product_type,1,high,please make similar video for women over 45,youtube,en
+skincare for medical aesthetics,product_type,1,medium,請問你有冇打過逆時針？,babykingdom,zh
+skincare for oily and sensitive skin,product_type,1,high,本身油肌敏感肌，主要係想改善黑頭粉刺,lihkg,zh
+skincare for pale-olive skin tones,product_type,1,high,I’m a pale-olive woman with purple hair,reddit,en
+skincare for pregnant women,product_type,1,high,有冇jm知道孕婦專用護膚品同一般護膚品有咩分別？,babykingdom,zh
+skincare for preventing freckles,product_type,1,high,My secret to not having freckles,instagram,en
+skincare for sensitive scalp,product_type,1,high,大家都知道我頭皮好敏感,instagram,zh
+targeted pore treatment,product_type,1,high,話說一直好想同同頑固毛孔惱煩講bye bye,instagram,zh
+skincare for smooth glass-like complexion,concern,1,medium,smooth and glass skin,youtube,en
+skincare for specific skin spots,concern,1,high,好似有些種類的斑是不適合用呢類面罩,babykingdom,zh
+skincare for teeth whitening,product_type,1,medium,"想美白牙齒,有人做左牙貼面嗎???",babykingdom,zh
+skincare guide in Hong Kong,product_type,1,high,見到你冇咗個眼袋，知你之前喺台灣做，但係我想問吓你有冇香港嘅介紹？,youtube,zh
+targeted texture treatment,product_type,1,medium,my skin is quite textured,reddit,en
+skincare routine for clogged pores,product_type,1,high,skin started breaking out and clogged pores appeared,reddit,en
+skincare routine guidance,product_type,1,high,I am completely overwhelmed by trying to figure this out myself,reddit,en
+skincare routine recommendations,product_type,1,high,Build Me A Routine,babykingdom,zh
+skincare with fewer preservatives,ingredient,1,high,但Melvita的花水勁多香料同防腐劑,youtube,zh
+snail skincare,product_type,1,high,真係好用？,babykingdom,zh
+soybean oil free products,ingredient,1,high,Read the back. 50% soybean oil ? 🤮,youtube,en
+spot treatment cream,product_type,1,high,去斑精華 邊隻有效？,babykingdom,zh
+stress-related skincare,concern,1,high,My stress levels are much better these days,instagram,zh
+sun patches,product_type,1,high,"Sun patches, sheet masks",youtube,en
+sun protection face masks,product_type,1,medium,好似幾好可惜冇貨,lihkg,zh
+sunscreen for hot weather,product_type,1,high,用緊mxm labo 防曬，我大汗人都唔易甩,babykingdom,zh
+sunscreen for rosacea,product_type,1,high,敏感肌玫瑰痤瘡防曬,babykingdom,zh
+sunscreen for sensitive acne-prone skin,product_type,1,high,looking for a sunscreen which would fit me,reddit,en
+sunscreen recommendations,product_type,1,high,今次是但執咗支Nivea妮維雅冰感防曬乳液,lihkg,zh
+sunscreen with clear regulations and testing,product_type,1,high,I’m not very familiar with Thailand’s sunscreen regulations,reddit,en
+sunscreen with natural glow enhancement,product_type,1,high,This might replace my go-to Beauty of Joseon and Round Lab Birch Juice SPFs,reddit,en
+sunscreen without cetearyl alcohol,product_type,1,high,"Or if you know of a sunscreen that matches the silky, moisturizing, perfect-glass-skin finish of DOKDO (at the proper amount) but without cetearyl alcohol",reddit,en
+supplements for skincare,product_type,1,low,#bestskincareproduct,instagram,en
+sustainable skincare,product_type,1,high,eco-conscious practices,instagram,en
+targeted treatment for congested pores,product_type,1,high,looking for routine help to clear up these blackheads,reddit,en
+targeted treatment for forehead bumps,product_type,1,high,What I’m doing rn is: - Nivea Deep Skin Cleanser - Celeteque Facial Tone - Celeteque Moisturiser,reddit,en
+targeted eye treatment,product_type,1,high,眼下面成日都好痕 又乾乾地,lihkg,zh
+treatment for post-period skin bumps,product_type,1,high,I don't what to treat this with,reddit,en
+tretinoin side effects treatment,concern,1,high,使用tret cream後出現大量白頭,reddit,en
+trustworthy skincare brands,product_type,1,high,部分品牌貴啲，唔係淨係因為要賺盡,lihkg,zh
+under-eye dark circles treatment,concern,1,high,haven’t been able to find it in years,reddit,en
+vegan collagen drinks,product_type,1,low,Is it good for vegans??,instagram,zh
+vitamin C serum for skin improvement,product_type,1,high,I recently stopped using my daily vitamin C...,reddit,en
+vitamin c serum for body,product_type,1,high,Suggest regional vitamin c and niacinamide serum what should apply in the body to even tone skin,instagram,zh
+water cream texture,formulation,1,high,water cream texture非常好,lihkg,zh
+watery toner replacement,product_type,1,high,I use this as my first toner after cleansing and it’s very watery,lihkg,zh
+targeted treatment for large pores,product_type,1,high,毛孔粗大真係煩到爆～,instagram,zh
+产品价格信息,product_type,1,high,I need how can take plz price this product,youtube,en
+泡沫保湿霜,formulation,1,medium,Bubble has a twisting moisturizer,youtube,en
+清爽修復精华,product_type,1,high,泛紅、痘印好多點算好？,instagram,zh
+眼周护理产品,product_type,1,high,under-eye bags and dark circles,reddit,en
+travel size skincare,product_type,1,high,想試Cerave 多啲但要美森買有啲煩,lihkg,zh
+travel-friendly moisturizers,product_type,1,high,會為豬仔包子塗咩護膚品,youtube,zh
+NMN and glutathione serum,ingredient,1,high,Dr.Once支精華仲有NMN同穀胱甘肽,babykingdom,zh
+No 7 skincare reviews,product_type,1,high,Has anyone tried No 7 skincare?,reddit,en
+SPF removal products,product_type,1,medium,Or to remove spf actually!,youtube,en
+Skin1004 product availability in Hong Kong,product_type,1,high,香港有冇得賣呢？,youtube,zh
+acne scar treatment,concern,1,high,What's the best way to get rid of acne scars? and acne?,reddit,en
+acne scar treatment options,product_type,1,high,I have acne scars that will not go away at all,reddit,en
+teeth whitening products,product_type,1,high,"想美白牙齒,有人做左牙貼面嗎???",babykingdom,zh
+acne skincare routine,product_type,1,high,Please make a video for oily acne spots skin as well,youtube,en
+acne treatment for back,product_type,1,high,背隻好多暗瘡可以用咩沖涼,lihkg,zh
+acne treatment for forehead,concern,1,medium,有咩A酸推介,lihkg,zh
+acne treatment for specific face zones,concern,1,high,They pop under the skin (?) and they’re very painful,reddit,en
+acne treatment options,product_type,1,high,同大家推介呢一隻韓國Olive Young暗瘡精華,instagram,zh
+thick barrier repairing cream,product_type,1,high,I need something thicker,reddit,en
+acne wash without sun sensitivity,product_type,1,high,Does anyone have any recommendations for an acne wash,reddit,en
+黑头去除产品,product_type,1,high,我之前鼻側差唔多面珠位都有啲黑頭,lihkg,zh

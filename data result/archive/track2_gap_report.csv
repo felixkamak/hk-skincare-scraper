@@ -1,0 +1,86 @@
+﻿need,category,demand_frequency,supply_count,gap_score,top_matching_products
+oil-control products,product_type,17,1,8.5,Biore UV Aqua Rich Tone Up Essence Lavender SPF 50+ PA++++
+eye cream for dark circles,product_type,17,1,8.5,Green Tangerine Vita C Dark Spot Care Eye Cream
+skincare for hormonal skin concerns,product_type,89,12,6.8462,Essence Jumbo 100ml - 3 Types | Pore Firming Serum | Madeca Cream Time Reverse
+retinoid products,product_type,7,1,3.5,Deep Cleansing Nose Pores Strips
+blackhead removal products,product_type,8,2,2.6667,Calendula Complete Cleansing Oil 200ml | Blackhead Melting Clear Pad
+skin brightening and evening out skin tone,concern,10,4,2.0,The 6 Peptide Skin Booster | All Day Vitamin Brightening & Balancing Facial Serum | The 6 Peptide Skin Booster Bundle Set
+k-beauty treatments masks,product_type,3,1,1.5,K-Beauty Lucky Bundle 6 pcs - Pore
+Skin1004 product availability in Hong Kong,product_type,1,0,1.0,
+eczema-specific products,product_type,1,0,1.0,
+nanotechnology skincare,product_type,1,0,1.0,
+intensive hydration products,product_type,16,18,0.8421,"Light On Serum Centella + Vita C | Time Revolution The First Essence 5X | Salmon Caring Newpair PDRN Booster 100,000 Shot Essence 1pc Set"
+anti-aging serum,product_type,8,9,0.8,SEOUL 1988 Serum : Retinal Liposome 2% + Black Ginseng | Black Rice Probiotics Barrier 2% NAD+ Serum Mist | SEOUL 1988 Serum : Retinal Liposome 2% + Black Ginseng Bundle Set
+effective firming serum,product_type,8,10,0.7273,Bakuchiol Plumping Serum | Pure Vitamin C24 Serum | Bakuchiol Plumping Serum Bundle Set
+scar treatment products,product_type,9,12,0.6923,Salicylic Acid Daily Gentle Cleanser | Salicylic Acid Daily Gentle Cleanser Bundle Set | Kill Lash Mascara Remover
+alternative dark spot cleanser,product_type,2,2,0.6667,9-Step Sachet Bundle Set | Gooseberry AHA Jelly Cleanser
+anti-aging facial treatment,product_type,1,1,0.5,Snail Mucin 95 + Peptide Facial Essence
+skincare routine for clogged pores,product_type,1,1,0.5,No.3 Blue Bio-Retinol Pore Refining Serum
+non-irritating toner,product_type,2,5,0.3333,"AHA, BHA, PHA 30 Days Miracle AC SOS Kit | Salmon Caring Centella Special Travel Kit Bag Set | Supple Preparation Facial Toner - 2 Types"
+travel size skincare,product_type,1,2,0.3333,Heartleaf Quercetinol Pore Deep Cleansing Foam Mini | Centella 5% Niacinamide Radiance Gel Cream Mini
+rosacea treatment products,product_type,1,2,0.3333,AZ Azelaic Acid 10 Serum | AZ Azelaic Acid 10 Serum Jumbo
+effective exfoliation products,product_type,4,15,0.25,Oat In Gentle Exfoliating Face Cleanser | Hydro Boost Enzyme Powder Wash | Black Rice Triple AHA Gentle Cleansing Gel
+daily use toner pads,formulation,3,11,0.25,Mugwort Essence | JIWOOGAE Heartleaf BHA Peeling Pad | Stretchfit Calming Pad
+morning cleansing alternatives,product_type,1,3,0.25,Cellup Gel To Water Cleanser | Sunday Morning Refreshing Cleansing Foam | AHA/BHA Clarifying Treatment Toner
+moisturizers from Taiwanese brands,product_type,1,3,0.25,Swimming Pool Toner 300ml | Swimming Pool Toner 155ml | Swimming Pool Toner 300ml Bundle Set
+lip moisturizing balm,product_type,1,3,0.25,Glutathione Niacinamide Cleansing Balm | Bellflower Cleansing Balm | Vita Airy Sun Primer
+facial products for hydration,product_type,4,18,0.2105,8 Hyaluronic Acid Hydrating Gentle Foaming Cleanser | PDRN Collagen Gel Cleanser | Rich Moist Foaming Cleanser (Renewal)
+azelaic acid products,ingredient,4,19,0.2,A-Control Mini Kit | Azelaic Acid 10 Hyaluron Redness Soothing Serum | A-Control 10% Azelaic Acid Serum
+dark spot/brightening serum,product_type,2,9,0.2,Vitamin C Boosting Serum | Green Tangerine Vita C Dark Spot Care Serum | Pore + Dark Spot Brightening Serum
+anti-redness mask,concern,4,20,0.1905,Glutathione Niacinamide Sheet Mask | Oat In Gentle Exfoliating Face Cleanser | Skincare Bundle Set
+targeted acne treatment for specific face zones,product_type,53,288,0.1834,Fresh Green Rice Mochi Cleanser | The Real Noni Acne Bubble Cleanser | Heartleaf Quercetinol Pore Deep Cleansing Foam
+oil-control sunscreen,product_type,29,158,0.1824,Fresh Green Rice Mochi Cleanser | 9-Step Sachet Bundle Set | Rice Whip Facial Cleanser
+travel-friendly moisturizers,product_type,1,5,0.1667,Fresh Green Rice Mochi Cleanser | Collagen Vita Wrinkle Multi Balm | Swimming Pool Toner 300ml
+targeted treatment for forehead bumps,product_type,1,8,0.1111,Deep Cleansing Nose Pores Strips | Silk Peptide Intensive Lifting Ampoule | No.5 Glutathione TXA Advanced Dark Spot Ampoule Concentrate
+effective firming serums,product_type,2,18,0.1053,Black Rice Probiotics Barrier Essence | Bakuchiol Plumping Serum | Black Rice Probiotics Barrier Essence Mini
+youthful skin products for teens,product_type,3,33,0.0882,Gooseberry AHA Jelly Cleanser | NAD+ Peptide Boosting Serum | Collagen Vita Wrinkle Multi Balm
+micro-needle sheet mask,product_type,2,22,0.087,Glutathione Niacinamide Sheet Mask | Oat In Gentle Exfoliating Face Cleanser | Skincare Bundle Set
+soybean oil free products,ingredient,1,12,0.0769,Radiance Cleansing Balm NEW | Glutathione Niacinamide Cleansing Balm | Glutathione Niacinamide Cleansing Oil
+cleanser for mixed skin,product_type,6,84,0.0706,Fresh Green Rice Mochi Cleanser | The Real Noni Acne Bubble Cleanser | Low pH Good Morning Gel Cleanser
+hydrating b5 serum,product_type,1,14,0.0667,YesStyle Exclusive Rice Glow Skincare Routine Set | Skincare Bundle Set | SEOUL 1988 Serum : Retinal Liposome 2% + Black Ginseng
+spot treatment cream,product_type,1,14,0.0667,9-Step Sachet Bundle Set | Green Tangerine Vita C Dark Spot Care Cream | Pore+Dark Spot Brightening Cream
+consistent formulations across regions,product_type,1,16,0.0588,EGF Blue Youth Activating Drop | Cemenrete Picotonic Shot Pigmentation Serum | Madeca Cream Time Reverse
+lighter textured snail products,formulation,2,33,0.0588,9-Step Sachet Bundle Set | Radiance Cleansing Balm NEW | Centella Sunflower Makeup-Melting Cleansing Balm
+fun textures for consistency,formulation,2,34,0.0571,PDRN Collagen Gel Cleanser | No.3 Pore & Makeup Cleansing Balm With Green Tea And Charcoal | 7 Rice Ceramide Hydrating Barrier Serum
+affordable brightening products,product_type,4,91,0.0435,Fresh Green Rice Mochi Cleanser | Kojic Acid Skin Brightening Soap | Rice Enzyme Brightening Cleansing Powder
+large capacity essences,product_type,1,24,0.04,A-Control 10% Azelaic Acid Serum | Peel Shot Exfoliating Black Rice Ampoule | Black Rice Night Knight Retinol Serum
+large capacity moisturizers,product_type,1,26,0.037,A-Control 10% Azelaic Acid Serum | Peel Shot Exfoliating Black Rice Ampoule | Black Rice Night Knight Retinol Serum
+prebiotics moisturizer dupe,product_type,1,26,0.037,A-Control 10% Azelaic Acid Serum | A-Control 10% Azelaic Acid Serum Mini | A-Control 10% Azelaic Acid Serum Bundle Set
+drugstore anti-aging products,product_type,1,31,0.0312,Bellflower Cleansing Balm | The Vita-A Retinal Shot Tightening Booster | SEOUL 1988 Serum : Retinal Liposome 2% + Black Ginseng
+products for hyperpigmentation,product_type,1,35,0.0278,The Vita-A Retinal Shot Tightening Booster | Vitamin C Booster Shot | Niacinamide 20 Serum
+pore minimizer products,product_type,4,172,0.0231,Fresh Green Rice Mochi Cleanser | Heartleaf Quercetinol Pore Deep Cleansing Foam | Heartleaf Pore Control Cleansing Oil
+pigmentation treatment,concern,1,50,0.0196,Kojic Acid Skin Brightening Soap | Perfect Lip & Eye Make Up Remover | The Vita-A Retinal Shot Tightening Booster
+scented day and night creams,product_type,2,110,0.018,"Low pH Good Morning Gel Cleanser Mini | Green Tea & Enzyme Powder Wash JUMBO | AHA,BHA,PHA 30 Days Miracle Acne Clear Foam"
+ingredient: tea tree oil,ingredient,1,56,0.0175,Fresh Green Rice Mochi Cleanser | Salicylic Acid Daily Gentle Cleanser | All Clean Balm 120ml
+alcohol-free hydrating mask,product_type,2,116,0.0171,Glutathione Niacinamide Sheet Mask | Matcha Hydrating Foam Cleanser | Mung Bean Ph-balanced Cleansing Foam Jumbo
+daily cleansers for CTM routine,product_type,1,72,0.0137,Fresh Green Rice Mochi Cleanser | YesStyle Exclusive Rice Glow Skincare Routine Set | Cellup Gel To Water Cleanser
+compact facial essence,product_type,2,167,0.0119,Bean Cleansing Oil Jumbo | 9-Step Trial Kit | Green Plum Refreshing Cleanser
+affordable hyaluronic acid serum,product_type,1,89,0.0111,9-Step Sachet Bundle Set | YesStyle Exclusive Rice Glow Skincare Routine Set | Skincare Bundle Set
+cleanser that eliminates need for second step,product_type,2,196,0.0102,Fresh Green Rice Mochi Cleanser | The Real Noni Acne Bubble Cleanser | Low pH Good Morning Gel Cleanser
+cream absorption issues,formulation,4,400,0.01,Glutathione Niacinamide Sheet Mask | 9-Step Trial Kit | 9-Step Sachet Bundle Set
+gel consistency SPF,product_type,3,301,0.0099,Black Rice Moisture 5.5 Soft Cleansing Gel | Low pH Good Morning Gel Cleanser | 9-Step Sachet Bundle Set
+Korean Vitamin C serum alternative,product_type,3,317,0.0094,Black Rice Moisture 5.5 Soft Cleansing Gel | Bean Cleansing Oil Jumbo | Black Rice Moisture Deep Cleansing Oil
+milky essence dupes,product_type,1,120,0.0083,Bean Cleansing Oil Jumbo | 9-Step Trial Kit | Deep Cleansing Nose Pores Strips
+NMN and glutathione serum,ingredient,2,253,0.0079,Glutathione Niacinamide Sheet Mask | 9-Step Sachet Bundle Set | Glutathione Niacinamide Skin 4 Types Sachet Set
+formulation: less moisturizing options,formulation,2,262,0.0076,Bean Cleansing Oil Jumbo | Green Plum Refreshing Cleanser | Mung Bean Ph-balanced Cleansing Foam
+pump bottle for toner,formulation,1,181,0.0055,9-Step Trial Kit | 9-Step Sachet Bundle Set | Glutathione Niacinamide Skin 4 Types Sachet Set
+tolerant SPF options,concern,1,189,0.0053,Heartleaf Pore Control Cleansing Oil Mild | Relief Sun: Rice + Probiotics | Relief Sun Aqua-fresh
+silicone-free SPF,product_type,1,190,0.0052,Heartleaf Pore Control Cleansing Oil Mild | TXA 2.5% Intensive Brightening Cream | Relief Sun: Rice + Probiotics
+SPF removal products,product_type,1,195,0.0051,Heartleaf Pore Control Cleansing Oil Mild | Oat In Gentle Exfoliating Face Cleanser | Calendula Complete Cleansing Oil 200ml
+daily cream with SPF for non-makeup users,product_type,2,431,0.0046,9-Step Trial Kit | 9-Step Sachet Bundle Set | Glutathione Niacinamide Skin 4 Types Sachet Set
+calcium factor serum,product_type,1,220,0.0045,9-Step Sachet Bundle Set | Glutathione Niacinamide Skin 4 Types Sachet Set | YesStyle Exclusive Rice Glow Skincare Routine Set
+formulation for better absorption,formulation,1,226,0.0044,Glutathione Niacinamide Sheet Mask | Kojic Acid Skin Brightening Soap | Ato Barrier 365 Cream Mini
+lip treatment that doesn't stick,formulation,1,229,0.0043,Glutathione Niacinamide Sheet Mask | Salicylic Acid Daily Gentle Cleanser | Mung Bean Ph-balanced Cleansing Foam
+indigo overnight repair cream,product_type,1,321,0.0031,9-Step Trial Kit | 9-Step Sachet Bundle Set | Glutathione Niacinamide Skin 4 Types Sachet Set
+centella asiatica products,ingredient,1,357,0.0028,Glutathione Niacinamide Sheet Mask | Fresh Green Rice Mochi Cleanser | The Real Noni Acne Bubble Cleanser
+rosacea-specific sun protection,product_type,1,354,0.0028,Fresh Green Rice Mochi Cleanser | Heartleaf Pore Control Cleansing Oil | Bean Cleansing Oil Jumbo
+rose otto serum,product_type,1,407,0.0025,The Real Noni Acne Bubble Cleanser | Heartleaf Quercetinol Pore Deep Cleansing Foam | Low pH Good Morning Gel Cleanser
+products for forehead texture,product_type,1,401,0.0025,Fresh Green Rice Mochi Cleanser | Bean Cleansing Oil Jumbo | Salicylic Acid Daily Gentle Cleanser
+gentle men's skincare service,product_type,1,436,0.0023,Glutathione Niacinamide Sheet Mask | Black Rice Moisture 5.5 Soft Cleansing Gel | Low pH Good Morning Gel Cleanser
+Moroccan ingredient products,ingredient,1,439,0.0023,Glutathione Niacinamide Sheet Mask | Fresh Green Rice Mochi Cleanser | Heartleaf Quercetinol Pore Deep Cleansing Foam
+lightweight hand cream,product_type,1,459,0.0022,Centella Cleansing Foam | Bean Cleansing Oil Jumbo | 9-Step Trial Kit
+tretinoin side effects treatment,concern,1,468,0.0021,Glutathione Niacinamide Sheet Mask | The Real Noni Acne Bubble Cleanser | Heartleaf Quercetinol Pore Deep Cleansing Foam
+acne wash without sun sensitivity,product_type,1,542,0.0018,Fresh Green Rice Mochi Cleanser | The Real Noni Acne Bubble Cleanser | Heartleaf Quercetinol Pore Deep Cleansing Foam
+concern for T-zone oil control,concern,1,604,0.0017,Fresh Green Rice Mochi Cleanser | The Real Noni Acne Bubble Cleanser | Heartleaf Quercetinol Pore Deep Cleansing Foam
+barrier repair serum for melanin rich skin,product_type,1,646,0.0015,Black Rice Moisture 5.5 Soft Cleansing Gel | Centella Cleansing Foam | Bean Cleansing Oil Jumbo
+niacinamide and tranexamic acid serum combination,formulation,1,893,0.0011,Glutathione Niacinamide Sheet Mask | Fresh Green Rice Mochi Cleanser | The Real Noni Acne Bubble Cleanser
